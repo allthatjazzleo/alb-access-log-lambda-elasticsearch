@@ -10,7 +10,7 @@
   ],
   "dependencies": {
     "alb-log-parser": "0.0.3",
-    "aws-sdk": "2.2.48",
+    "aws-sdk": "2.1693.0",
     "byline": "4.2.1",
     "elb-log-parser": "0.0.2",
     "path": "0.12.7",
